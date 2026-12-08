@@ -1,5 +1,5 @@
 # ypnacollage-demo
 This is not my first Repository.
 <br>
-Author- Badass Raju
+Author- Badass Raju Ji
 
